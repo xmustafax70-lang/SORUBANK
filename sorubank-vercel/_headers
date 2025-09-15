@@ -1,0 +1,11 @@
+/static/js/*
+  Content-Type: text/javascript
+
+/static/css/*
+  Content-Type: text/css
+
+/*.js
+  Content-Type: text/javascript
+
+/*.css
+  Content-Type: text/css
